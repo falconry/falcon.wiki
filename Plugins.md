@@ -1,6 +1,6 @@
 # Known plugins
 
 - [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management for Falcon
-- [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in falcon
+- [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
 - [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support for Falcon (only Oauth2 provider supported at the moment)
 - [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
