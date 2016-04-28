@@ -1,4 +1,4 @@
-# Known plugins
+_Please include your Falcon add-on in the list below. Thanks!_
 
 - [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management for Falcon
 - [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
