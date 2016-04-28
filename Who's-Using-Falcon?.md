@@ -1,16 +1,16 @@
 _Please add your framework, project, or company below. Thanks!_
 
-# Web Frameworks
+## Web Frameworks
 
 * [Hug](https://github.com/timothycrosley/hug)
 
-# Community Projects
+## Community Projects
 
 * [Mailman](http://www.list.org/)
 * [Sikr](https://github.com/sikrvault/sikr)
 * [BAN](https://github.com/etalab/ban)
 
-# Organizations
+## Organizations
 
 * Rackspace
 * LeadPages
