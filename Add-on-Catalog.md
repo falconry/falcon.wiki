@@ -4,3 +4,4 @@ _Please include your Falcon add-on in the list below. Thanks!_
 - [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
 - [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support for Falcon (only Oauth2 provider supported at the moment)
 - [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
+- [stoplight] (https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
