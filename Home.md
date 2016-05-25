@@ -4,5 +4,6 @@ The [documentation for the Falcon framework](http://falcon.readthedocs.org/en/la
 
 * [[Add-on Catalog]]
 * [[Who's using Falcon?]]
+* [[PyCon Sprint 2016]]
 
 
