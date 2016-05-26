@@ -2,7 +2,7 @@ Hi, thanks for your interest in contributing to the Falcon framework!
 
 Falcon is a very fast, very *minimal* Python web framework for creating microservices, app backends, and higher-level frameworks. Rather than attempting to pave over the web, Falcon embraces HTTP and the REST architectural style.
 
-Please come hack with us on the framework or your own Falcon-related project. We welcome first-time contributors. During this year's sprint we'll be working on the [1.1 milestone](https://github.com/falconry/falcon/milestones/Version%201.1).
+We invite everyone to come hack with us on the framework or your own Falcon-related project. This is a great opportunity to learn about web internals and Python performance tuning. First-time contributors of all skill levels are welcome. During this year's sprint we'll be working on the [1.1 milestone](https://github.com/falconry/falcon/milestones/Version%201.1).
 
 Already using Falcon? Please add your project or organization to [Who's Using Falcon](https://github.com/falconry/falcon/wiki/Who's-Using-Falcon%3F). Thanks!
 
