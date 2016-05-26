@@ -24,7 +24,7 @@ Hope to see you there!
 
 * **Native Twisted support.** Tulip is promising, and we'll get there as well, but we are starting with Twisted since it is currently the most battle-tested, production-grade approach to async workloads within the Python ecosystem.
 * **Filter support for URI templates.** The idea here is to allow a URI template to include some kind of transformation filter for a given parameter. For example, specifying `int` would result in the param being parsed as an int. This could also be used for input validation.
-* **Form Support**. We need to make sure Falcon has fast, first-class support for parsing `multipart/form-data` and `application/x-www-form-urlencoded`. If we do this as an add-on, we'll probably still need to do some work on the core framework to afford a clean interface with the add-on.
+* **Form support**. We need to make sure Falcon has fast, first-class support for parsing `multipart/form-data` and `application/x-www-form-urlencoded`. If we do this as an add-on, we'll probably still need to do some work on the core framework to afford a clean interface with the add-on.
 
 ## Starter Projects
 
