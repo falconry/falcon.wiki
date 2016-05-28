@@ -14,8 +14,10 @@ See also: [[Add-on Catalog]]
 
 ## Organizations
 
-* Rackspace
+* 7ideas
+* Cronitor
+* Hurricane Electric
 * LeadPages
 * OpenStack
-* Hurricane Electric
-* 7ideas
+* Rackspace
+
