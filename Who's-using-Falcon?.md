@@ -17,7 +17,7 @@ See also: [[Add-on Catalog]]
 * 7ideas
 * Cronitor
 * Hurricane Electric
-* LeadPages
+* Leadpages
 * OpenStack
 * Rackspace
 
