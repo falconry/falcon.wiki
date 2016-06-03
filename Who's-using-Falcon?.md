@@ -21,4 +21,5 @@ See also: [[Add-on Catalog]]
 * Leadpages
 * OpenStack
 * Rackspace
+* Shiftgig
 
