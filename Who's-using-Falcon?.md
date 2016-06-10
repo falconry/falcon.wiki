@@ -22,4 +22,5 @@ See also: [[Add-on Catalog]]
 * OpenStack
 * Rackspace
 * Shiftgig
+* Opera Software
 
