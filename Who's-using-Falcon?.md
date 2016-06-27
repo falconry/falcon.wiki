@@ -1,6 +1,9 @@
 _Please add your framework, project, or company below. Thanks!_
 
-(See also the [[Add-on Catalog]] and a list of [[Higher-Level Frameworks]].)
+## Libraries
+
+* [[Add-on Catalog]] 
+* [[Higher-Level Frameworks]]
 
 ## Community Projects
 
