@@ -1,10 +1,6 @@
 _Please add your framework, project, or company below. Thanks!_
 
-See also: [[Add-on Catalog]]
-
-## Web Frameworks
-
-* [Hug](https://github.com/timothycrosley/hug)
+(See also the [[Add-on Catalog]] and a list of [[Higher-Level Frameworks]].)
 
 ## Community Projects
 
