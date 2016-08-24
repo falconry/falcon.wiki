@@ -1,5 +1,7 @@
 _Please include your Falcon add-on in the list below. Thanks!_
 
+PyPI projects that declare the Framework :: Falcon classifier or whose name starts with falcon- are considered plugins.
+
 - [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management for Falcon
 - [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
 - [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support for Falcon (only Oauth2 provider supported at the moment)
