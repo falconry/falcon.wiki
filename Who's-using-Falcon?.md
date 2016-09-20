@@ -24,3 +24,4 @@ _Please add your framework, project, or company below. Thanks!_
 * tempfil.es
 * Opera Software
 * Wargaming
+* Linkedin
