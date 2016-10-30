@@ -28,3 +28,4 @@ _Please add your framework, project, or company below. Thanks!_
 * Mesosphere
 * JW Player
 * [KelasKita](https://kelaskita.com)
+* [Perdix Software](https://www.perdixsw.com)
