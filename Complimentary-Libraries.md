@@ -1,0 +1,18 @@
+_If you have found a package particularly helpful in your project, and you don't see it below, please consider editing this page and adding it. Thanks!_
+
+This page provides examples of general-purpose (i.e., not Falcon-specific) Python packages that compliment the Falcon web framework. This list is not meant to be exhaustive, or to be interpreted as any kind of endorsement of these packages. Rather, it simply provides a starting point from which to begin your own exploration of potentially useful projects from the Python community. 
+
+* Sessions and Caching
+  * [beaker](http://beaker.readthedocs.io/en/latest/sessions.html#sessions)
+* Configuration
+  * [toml](https://github.com/uiri/toml)
+  * [confuse](http://confuse.readthedocs.io)
+  * [loadconfig](https://loadconfig.readthedocs.io)
+* Serialization
+  * [ujson](https://pypi.python.org/pypi/ujson)
+  * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
+  * [jsonschema](https://python-jsonschema.readthedocs.io)
+  * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
+* Databases
+  * [SQLAlchemy](http://www.sqlalchemy.org/)
+
