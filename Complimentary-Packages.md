@@ -4,6 +4,11 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
 
 * Sessions and caching
   * [beaker](http://beaker.readthedocs.io/en/latest/sessions.html#sessions)
+* Cryptography
+  * [cryptography](https://cryptography.io/)
+  * [pynacl](https://pynacl.readthedocs.io/)
+  * [bcrypt](https://pypi.python.org/pypi/bcrypt/)
+  * [pyopenssl](https://pyopenssl.readthedocs.io/)
 * Plugin Management
   * [pike](https://pyarmory-pike.readthedocs.io)
 * Configuration
