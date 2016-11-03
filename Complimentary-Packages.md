@@ -24,5 +24,6 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [alchemize](https://alchemize.readthedocs.io/)
 * Databases
   * [SQLAlchemy](http://www.sqlalchemy.org/)
+  * [SQLAlchemy-Utils](https://sqlalchemy-utils.readthedocs.io/)
   * [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi)
 
