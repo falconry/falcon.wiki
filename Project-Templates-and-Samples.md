@@ -5,4 +5,4 @@
 
 ## Sample Projects
 
-* <your sample project here>
+* _your sample project here_
