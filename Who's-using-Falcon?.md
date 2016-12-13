@@ -14,6 +14,7 @@ _Please add your framework, project, or company below. Thanks!_
 ## Organizations
 
 * 7ideas
+* [Appido Streaming Service](https://www.appido.ir)
 * Cronitor
 * EMC
 * Hurricane Electric
