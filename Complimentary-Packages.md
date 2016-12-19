@@ -31,4 +31,6 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [specter](https://specter.readthedocs.io)
   * [pretend](https://pypi.python.org/pypi/pretend)
   * [testing.postgresql](https://pypi.python.org/pypi/testing.postgresql/)
+* Error Handling
+  * [backoff](https://pypi.python.org/pypi/backoff)
 
