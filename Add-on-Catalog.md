@@ -2,9 +2,16 @@ _Please include your Falcon add-on in the list below. Thanks!_
 
 Thought not required, PyPI projects that declare the Framework :: Falcon classifier or whose name starts with falcon- are considered add-ons.
 
-- [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management for Falcon
-- [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
-- [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support for Falcon (only Oauth2 provider supported at the moment)
-- [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
-- [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
-- [stoplight] (https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
+* AuthN/Z
+  * [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support
+  * [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management
+* Serialization and Validation
+  * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
+  * [falconjsonio](https://pypi.python.org/pypi/falconjsonio/1.0.1) JSON-Schema input and output for Falcon
+  * [falcon_json](https://pypi.python.org/pypi/falcon_json) Falcon JSON helpers
+  * [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
+  * [stoplight] (https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
+* API Specification
+  * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
+* Other
+  * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
