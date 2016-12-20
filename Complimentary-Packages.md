@@ -4,6 +4,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
 
 * Sessions and caching
   * [beaker](http://beaker.readthedocs.io/en/latest/sessions.html#sessions)
+  * [dogpile](https://dogpilecache.readthedocs.io)
 * Cryptography
   * [cryptography](https://cryptography.io/)
   * [pynacl](https://pynacl.readthedocs.io/)
