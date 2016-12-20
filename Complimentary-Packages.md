@@ -26,8 +26,9 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [SQLAlchemy](http://www.sqlalchemy.org/)
   * [SQLAlchemy-Utils](https://sqlalchemy-utils.readthedocs.io/)
   * [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi)
-* Error Handling
+* Rate Limiting
   * [backoff](https://pypi.python.org/pypi/backoff)
+  * [limits](https://pypi.python.org/pypi/limits/1.2.0)
 * Testing
   * [pytest](http://doc.pytest.org/)
   * [specter](https://specter.readthedocs.io)
