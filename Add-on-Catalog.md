@@ -5,6 +5,6 @@ Thought not required, PyPI projects that declare the Framework :: Falcon classif
 - [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management for Falcon
 - [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
 - [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support for Falcon (only Oauth2 provider supported at the moment)
+- [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
 - [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
 - [stoplight] (https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
-- [graceful] (https://github.com/swistakm/graceful) Elegant REST toolkit for Falcon for building self-descriptive and easily documentable resources and serializers
