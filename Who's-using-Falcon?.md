@@ -30,3 +30,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [JW Player](https://www.jwplayer.com/)
 * [KelasKita](https://kelaskita.com)
 * [Perdix Software](https://www.perdixsw.com)
+* [Waterfall](www.waterfall.com)
