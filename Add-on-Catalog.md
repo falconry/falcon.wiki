@@ -1,6 +1,6 @@
 _Please include your Falcon add-on in the list below. Thanks!_
 
-Thought not required, PyPI projects that declare the Framework :: Falcon classifier or whose name starts with falcon- are considered add-ons.
+Thought not required, PyPI projects whose name starts with `falcon-` are considered add-ons.
 
 * AuthN/Z
   * [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support
