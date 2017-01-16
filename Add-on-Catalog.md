@@ -16,4 +16,4 @@ Thought not required, PyPI projects whose name starts with `falcon-` are conside
   * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
 * Other
   * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
-  * [falcon-require-https)(https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
+  * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
