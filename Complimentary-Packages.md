@@ -19,6 +19,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [aumbry](https://aumbry.readthedocs.io/)
 * Serialization
   * [ujson](https://pypi.python.org/pypi/ujson)
+    * NOTE: Only use with CPython (ujson is actually slower than json on PyPy)
   * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
   * [jsonschema](https://python-jsonschema.readthedocs.io)
   * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
