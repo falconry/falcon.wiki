@@ -17,6 +17,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Appido Streaming Service](https://www.appido.ir)
 * Cronitor
 * EMC
+* [JD.COM](https://www.jd.com/)
 * Hurricane Electric
 * Leadpages
 * OpenStack
@@ -26,7 +27,6 @@ _Please add your framework, project, or company below. Thanks!_
 * Opera Software
 * Wargaming
 * Linkedin
-* [JD.COM](https://www.jd.com/)
 * Mesosphere
 * [JW Player](https://www.jwplayer.com/)
 * [KelasKita](https://kelaskita.com)
