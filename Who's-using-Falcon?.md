@@ -36,3 +36,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Gengo](https://www.gengo.com)
 * [Perdoo](https://www.perdoo.com)
 * [Zoetrope Labs](https://zoetrope.io)
+* [Loanzen Technology](https://loanzen.in)
