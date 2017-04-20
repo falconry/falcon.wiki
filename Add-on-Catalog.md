@@ -13,10 +13,10 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falconjsonio](https://pypi.python.org/pypi/falconjsonio/1.0.1) JSON-Schema input and output for Falcon
   * [falcon_json](https://pypi.python.org/pypi/falcon_json) Falcon JSON helpers
   * [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
-  * [stoplight] (https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
+  * [stoplight](https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
 * API Specification
   * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
 * Other
   * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
-  * [falcon-sslify] (https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
+  * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
