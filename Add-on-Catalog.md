@@ -6,6 +6,8 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support
   * [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management
   * [falcon-jwt-checker](https://github.com/jhildreth/falcon-jwt-checker) JSON Web Token Checking
+  * [falcon-auth](https://pypi.python.org/pypi/falcon-auth) Authentication Middleware + JWT/Basic/Token/Multi authentication Backends.
+
 * Serialization and Validation
   * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
   * [falconjsonio](https://pypi.python.org/pypi/falconjsonio/1.0.1) JSON-Schema input and output for Falcon
@@ -17,3 +19,4 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
 * Other
   * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
+  * [falcon-sslify] (https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
