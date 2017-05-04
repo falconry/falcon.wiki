@@ -10,6 +10,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Mailman](http://www.list.org/)
 * [Sikr](https://github.com/sikrvault/sikr)
 * [BAN](https://github.com/etalab/ban)
+* [IUS](https://ius.io)
 
 ## Organizations
 
