@@ -20,4 +20,3 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
   * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
-  * [python-peach](https://pypi.python.org/pypi/python-peach) Lightweight framework to build restfulf apis
