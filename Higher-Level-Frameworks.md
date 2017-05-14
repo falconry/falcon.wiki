@@ -2,3 +2,4 @@ The following projects build on Falcon to provide higher-level abstractions. Fee
 
 * [Graceful](https://github.com/swistakm/graceful) - Elegant REST toolkit for Falcon for building self-descriptive and easily documentable resources and serializers
 * [Hug](https://github.com/timothycrosley/hug) - Make developing APIs as simple as possible, but no simpler.
+* [Peach](https://github.com/sebastiandev/peach) - Lightweight framework for building Restful APIs in a breeze.
