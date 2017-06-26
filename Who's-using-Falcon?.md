@@ -40,3 +40,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Loanzen Technology](https://loanzen.in)
 * [SiQueries](http://siqueries.com)
 * [Asiana Tech](https://www.asianatech.com/)
+* [Plexxi](plexxi.com)
