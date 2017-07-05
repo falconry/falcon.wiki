@@ -1,6 +1,6 @@
 _Please include your Falcon add-on in the list below. Thanks!_
 
-This list is only meant as a starting point; you may wish to [search PyPI directly](https://pypi.python.org/pypi?%3Aaction=search&term=falcon) for additional packages. Thought not required, PyPI projects whose name starts with `falcon-` are considered add-ons.
+This list is only meant as a starting point; you may wish to [search PyPI directly](https://pypi.python.org/pypi?%3Aaction=search&term=falcon) for additional packages. Though not required, PyPI projects whose name starts with `falcon-` are considered add-ons.
 
 * AuthN/Z
   * [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support
