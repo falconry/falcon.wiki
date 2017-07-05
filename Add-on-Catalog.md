@@ -7,6 +7,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management
   * [falcon-jwt-checker](https://github.com/jhildreth/falcon-jwt-checker) JSON Web Token Checking
   * [falcon-auth](https://pypi.python.org/pypi/falcon-auth) Authentication Middleware + JWT/Basic/Token/Multi authentication Backends.
+  * [falcon-policy](https://github.com/falconry/falcon-policy) Role-based security policy middleware
 
 * Serialization and Validation
   * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
