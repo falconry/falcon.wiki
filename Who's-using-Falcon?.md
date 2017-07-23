@@ -18,6 +18,7 @@ _Please add your framework, project, or company below. Thanks!_
 
 * 7ideas
 * [Appido Streaming Service](https://www.appido.ir)
+* [Skosh Interative](http://skosh.io)
 * Cronitor
 * EMC
 * [JD.COM](https://www.jd.com/)
