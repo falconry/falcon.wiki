@@ -44,3 +44,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [SiQueries](http://siqueries.com)
 * [Asiana Tech](https://www.asianatech.com/)
 * [Plexxi](plexxi.com)
+* [HDE](https://hde.co.jp/en/)
