@@ -46,3 +46,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Plexxi](plexxi.com)
 * [HDE](https://hde.co.jp/en/)
 * [Zetaops](http://www.zetaops.io)
+* [Buzzni](https://www.hsmoa.com)
