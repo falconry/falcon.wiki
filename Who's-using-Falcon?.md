@@ -16,7 +16,7 @@ _Please add your framework, project, or company below. Thanks!_
 
 ## Organizations
 
-* 7ideas
+* [7ideas](http://www.7ideas.com)
 * [Appido Streaming Service](https://www.appido.ir)
 * [Skosh Interative](http://skosh.io)
 * Cronitor
@@ -47,3 +47,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [HDE](https://hde.co.jp/en/)
 * [Zetaops](http://www.zetaops.io)
 * [Buzzni](https://www.hsmoa.com)
+* [Roomdi.com](http://www.roomdi.com)
