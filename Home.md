@@ -4,7 +4,7 @@ The [documentation for the Falcon framework](http://falcon.readthedocs.org/en/la
 
 * [[Who's using Falcon?]]
 * [[Add-on Catalog]]
-* [[Complimentary Packages]] 
+* [[Complementary Packages]] 
 * [[Project Templates and Samples]]
 
 
