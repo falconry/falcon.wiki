@@ -17,6 +17,9 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [confuse](http://confuse.readthedocs.io)
   * [loadconfig](https://loadconfig.readthedocs.io)
   * [aumbry](https://aumbry.readthedocs.io/)
+* Forms
+  * [streaming-form-data](https://github.com/siddhantgoel/streaming-form-data)
+    * Use to parse ``multipart/form-data`` in chunks
 * Serialization
   * [ujson](https://pypi.python.org/pypi/ujson)
     * NOTE: Only use with CPython (ujson is actually slower than json on PyPy)
@@ -36,5 +39,4 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [specter](https://specter.readthedocs.io)
   * [pretend](https://pypi.python.org/pypi/pretend)
   * [testing.postgresql](https://pypi.python.org/pypi/testing.postgresql/)
-
 
