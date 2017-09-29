@@ -2,6 +2,8 @@ _If you have found a package particularly helpful in your project, and you don't
 
 This page provides examples of general-purpose (i.e., not Falcon-specific) Python packages that complement the Falcon web framework. This list is not meant to be exhaustive, or to be interpreted as any kind of endorsement of these packages. Rather, it simply provides a starting point from which to begin your own exploration of potentially useful projects from the Python community. 
 
+👉 In addition to the Python packages below, you may want to check out the OAuth, rate-limiting, and other [plugins](https://getkong.org/plugins/) offered by the open-source [Kong API Gateway](https://getkong.org).
+
 * Sessions and caching
   * [beaker](http://beaker.readthedocs.io/en/latest/sessions.html#sessions)
   * [dogpile](https://dogpilecache.readthedocs.io)
@@ -39,4 +41,3 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [specter](https://specter.readthedocs.io)
   * [pretend](https://pypi.python.org/pypi/pretend)
   * [testing.postgresql](https://pypi.python.org/pypi/testing.postgresql/)
-
