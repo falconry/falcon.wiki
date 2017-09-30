@@ -24,7 +24,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
     * Use to parse ``multipart/form-data`` in chunks
 * Serialization
   * [ujson](https://pypi.python.org/pypi/ujson)
-    * NOTE: Only use with CPython (ujson is actually slower than json on PyPy)
+    * Warning: Only use with CPython (ujson is actually slower than json on PyPy)
   * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
   * [jsonschema](https://python-jsonschema.readthedocs.io)
   * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
@@ -33,6 +33,9 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [SQLAlchemy](http://www.sqlalchemy.org/)
   * [SQLAlchemy-Utils](https://sqlalchemy-utils.readthedocs.io/)
   * [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi)
+* Files
+  * [aiofiles](https://github.com/Tinche/aiofiles)
+    * For use with Falcon's upcoming asyncio support
 * Rate Limiting
   * [backoff](https://pypi.python.org/pypi/backoff)
   * [limits](https://pypi.python.org/pypi/limits/1.2.0)
