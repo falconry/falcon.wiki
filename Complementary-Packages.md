@@ -9,6 +9,8 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [dogpile](https://dogpilecache.readthedocs.io)
   * [JWCrypto](http://jwcrypto.readthedocs.io) 
     * Implements JSON Web Tokens (JWT) and other Javascript Object Signing and Encryption (JOSE) Web Standards as they are being developed
+  * [Biscuits](https://github.com/pyrates/biscuits/)
+    * Fast server-side cookie handling 
 * Cryptography
   * [cryptography](https://cryptography.io/)
   * [pynacl](https://pynacl.readthedocs.io/)
