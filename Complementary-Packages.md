@@ -7,8 +7,10 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
 * Sessions and caching
   * [beaker](http://beaker.readthedocs.io/en/latest/sessions.html#sessions)
   * [dogpile](https://dogpilecache.readthedocs.io)
+  * [PyJWT](https://github.com/jpadilla/pyjwt/)
+    * Implements JSON Web Tokens (JWT)
   * [JWCrypto](http://jwcrypto.readthedocs.io) 
-    * Implements JSON Web Tokens (JWT) and other Javascript Object Signing and Encryption (JOSE) Web Standards as they are being developed
+    * Implements JSON Web Tokens (JWT) and other Javascript Object Signing and Encryption (JOSE) Web Standards
   * [Biscuits](https://github.com/pyrates/biscuits/)
     * Fast server-side cookie handling 
 * Cryptography
