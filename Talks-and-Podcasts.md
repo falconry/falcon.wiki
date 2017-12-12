@@ -7,3 +7,7 @@ _Please link to your Falcon-related talks and podcast episodes below. Thanks!_
 ## Talks
 
 * _(Your talk here)_
+
+## Blog Posts
+
+* _(Your blog post here)_
