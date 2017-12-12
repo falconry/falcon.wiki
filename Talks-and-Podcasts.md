@@ -1,4 +1,4 @@
-_Please link to your Falcon-related talks and podcast episodes below. Thanks!_
+_Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
 ## Podcasts
 
