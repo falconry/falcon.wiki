@@ -4,11 +4,11 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 * [TalkPython Episode #129: Falcon: The bare-metal Python web framework](https://talkpython.fm/episodes/show/129/falcon-the-bare-metal-python-web-framework) (2017)
 
-## Talks
-
-* [The Definitive Introduction to Falcon](https://speakerdeck.com/cabrera/the-definitive-introduction-to-falcon) (2013)
-
 ## Blog Posts
 
 * [Create a scalable REST API with Falcon and RHSCL](https://developers.redhat.com/blog/2017/12/29/create-scalable-rest-api-falcon-rhscl/) (2017)
 * [An Unladen Web Framework](http://blog.kgriffs.com/2013/07/02/python-fast-web-service-framework.html) (2013)
+
+## Talks
+
+* [The Definitive Introduction to Falcon](https://speakerdeck.com/cabrera/the-definitive-introduction-to-falcon) (2013)
