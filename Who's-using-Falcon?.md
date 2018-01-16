@@ -50,3 +50,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Roomdi.com](http://www.roomdi.com)
 * [Webinterpret](https://webinterpret.com)
 * [Screen9](https://screen9.com)
+* [Zoomi](http://zoomiinc.com)
