@@ -21,6 +21,5 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
 * Other
   * [falcon-resource-factory](https://pypi.python.org/pypi/falcon-resource-factory) Handle requests for a single item as well as multiple items
   * [pytest-falcon](https://github.com/yohanboniface/pytest-falcon) Pytest utils for Falcon
-  * [pytest-falcon-fixtures](https://github.com/cryptomaniac512/pytest-falcon-fixtures) Pytest fixtures for Falcon Framework
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
   * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
