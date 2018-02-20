@@ -24,3 +24,4 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [pytest-falcon-client](https://github.com/cryptomaniac512/pytest-falcon-client) Pytest fixture with awesome client
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
   * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
+  * [falcon_ask](https://github.com/pvsune/falcon_ask) Toolkit for writing Amazon Alexa skills in your Falcon app
