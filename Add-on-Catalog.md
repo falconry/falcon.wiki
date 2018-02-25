@@ -25,3 +25,4 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-require-https](https://github.com/falconry/falcon-require-https) Middleware to require HTTPS
   * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
   * [falcon_ask](https://github.com/pvsune/falcon_ask) Toolkit for writing Amazon Alexa skills in your Falcon app
+  * [falcon_sugar](https://github.com/Bogdanp/falcon_sugar)  Small bits of syntactic sugar for Falcon apps
