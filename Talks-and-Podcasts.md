@@ -2,6 +2,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Blog Posts
 
+* [Asynchronous Tasks with Falcon and Celery](https://testdriven.io/asynchronous-tasks-with-falcon-and-celery) (2018)
 * [Create a scalable REST API with Falcon and RHSCL](https://developers.redhat.com/blog/2017/12/29/create-scalable-rest-api-falcon-rhscl/) (2017)
 * [An Unladen Web Framework](http://blog.kgriffs.com/2013/07/02/python-fast-web-service-framework.html) (2013)
 
