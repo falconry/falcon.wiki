@@ -13,6 +13,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [IUS](https://ius.io)
 * [Iris](https://github.com/linkedin/iris)
 * [Iris relay](https://github.com/linkedin/iris-relay)
+* [Exchangerates API](https://exchangeratesapi.io/)
 
 ## Organizations
 
