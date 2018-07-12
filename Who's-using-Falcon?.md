@@ -59,3 +59,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Site Blindado](https://www.siteblindado.com/)
 * [Clevy](https://www.clevy.io)
 * [Docsie](https://docsie.io)
+* [VNET a.s.](https://vnet.sk/sk/)
