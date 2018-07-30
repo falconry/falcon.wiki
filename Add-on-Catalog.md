@@ -17,6 +17,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [stoplight](https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
   * [falguard](https://github.com/gwaramadze/falguard) Requests validation against OpenAPI (Swagger) schema
 * API Specification
+  * [falcon-apispec](https://github.com/alysivji/falcon-apispec) [APISpec](https://github.com/marshmallow-code/apispec) plugin that generates OpenAPI specification (aka Swagger) for Falcon web applications
   * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
 * Other
   * [falcon-resource-factory](https://pypi.python.org/pypi/falcon-resource-factory) Handle requests for a single item as well as multiple items
