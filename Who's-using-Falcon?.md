@@ -60,3 +60,4 @@ _Please add your framework, project, or company below. Thanks!_
 * [Clevy](https://www.clevy.io)
 * [Docsie](https://docsie.io)
 * [VNET a.s.](https://vnet.sk/sk/)
+* [Lyxel Labs](http://lyxellabs.com/)
