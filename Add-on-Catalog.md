@@ -9,6 +9,9 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-auth](https://pypi.python.org/pypi/falcon-auth) Authentication Middleware + JWT/Basic/Token/Multi authentication Backends.
   * [falcon-policy](https://github.com/falconry/falcon-policy) Role-based security policy middleware
 
+* Security
+  * [Secure](https://github.com/cakinney/secure) 🔒 security headers and cookie attributes for Python web frameworks
+
 * Serialization and Validation
   * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
   * [falconjsonio](https://pypi.python.org/pypi/falconjsonio/1.0.1) JSON-Schema input and output for Falcon
