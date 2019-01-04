@@ -6,3 +6,4 @@
 ## Sample Projects
 
 * https://github.com/jmvrbanac/falcon-example
+* https://github.com/wileykestner/falcon-sqlalchemy-demo
