@@ -9,6 +9,9 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-auth](https://pypi.python.org/pypi/falcon-auth) Authentication Middleware + JWT/Basic/Token/Multi authentication Backends.
   * [falcon-policy](https://github.com/falconry/falcon-policy) Role-based security policy middleware
 
+* Caching
+  * [falcon-redis-cache](https://github.com/neetjn/falcon-redis-cache) Redis cache middleware
+
 * Security
   * [Secure](https://github.com/cakinney/secure) 🔒 security headers and cookie attributes for Python web frameworks
 
