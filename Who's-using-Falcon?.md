@@ -19,48 +19,49 @@ _Please add your framework, project, or company below. Thanks!_
 
 * [7ideas](http://www.7ideas.com)
 * [Appido Streaming Service](https://www.appido.ir)
-* [Skosh Interative](http://skosh.io)
+* [Asiana Tech](https://www.asianatech.com/)
+* [Buzzni](https://www.hsmoa.com)
+* [Clevy](https://www.clevy.io)
 * Cronitor
+* [Dalia](https://daliaresearch.com)
+* [Docsie](https://docsie.io)
+* [eControls](https://dg2r.fr)
 * EMC
-* [JD.COM](https://www.jd.com/)
+* [Gengo](https://www.gengo.com)
+* [HDE](https://hde.co.jp/en/)
 * Hurricane Electric
-* Leadpages
-* OpenStack
-* Rackspace
-* Shiftgig
-* tempfil.es
-* Opera Software
-* Wargaming
-* Linkedin
-* Mesosphere
+* [JD.COM](https://www.jd.com/)
 * [JW Player](https://www.jwplayer.com/)
 * [KelasKita](https://kelaskita.com)
-* [Perdix Software](https://www.perdixsw.com)
-* [Waterfall](www.waterfall.com)
-* Royal Bank of Scotland
-* [Gengo](https://www.gengo.com)
-* [Perdoo](https://www.perdoo.com)
-* [Zoetrope Labs](https://zoetrope.io)
+* Leadpages
+* Linkedin
 * [Loanzen Technology](https://loanzen.in)
-* [SiQueries](http://siqueries.com)
-* [Asiana Tech](https://www.asianatech.com/)
-* [Plexxi](plexxi.com)
-* [HDE](https://hde.co.jp/en/)
-* [Zetaops](http://www.zetaops.io)
-* [Buzzni](https://www.hsmoa.com)
-* [Roomdi.com](http://www.roomdi.com)
-* [Webinterpret](https://webinterpret.com)
-* [Screen9](https://screen9.com)
-* [Zoomi](http://zoomiinc.com)
-* [SWIPS](http://swips.co)
-* [eControls](https://dg2r.fr)
-* [MLB Advanced Media](https://www.mlb.com/)
-* Tag 225
-* [Site Blindado](https://www.siteblindado.com/)
-* [Clevy](https://www.clevy.io)
-* [Docsie](https://docsie.io)
-* [VNET a.s.](https://vnet.sk/sk/)
 * [Lyxel Labs](http://lyxellabs.com/)
-* [Sqrrl Fintech](https://sqrrl.in)
+* [MLB Advanced Media](https://www.mlb.com/)
+* Mesosphere
+* [OpenStack](https://www.openstack.org/)
+* Opera Software
 * [Orchestrator](https://www.getorchestrator.com)
-* [Dalia](https://daliaresearch.com)
+* [Paypal](https://www.paypal.com)
+* [Perdix Software](https://www.perdixsw.com)
+* [Perdoo](https://www.perdoo.com)
+* [Plexxi](plexxi.com)
+* Rackspace
+* [Roomdi.com](http://www.roomdi.com)
+* Royal Bank of Scotland
+* [SWIPS](http://swips.co)
+* [Screen9](https://screen9.com)
+* Shiftgig
+* [SiQueries](http://siqueries.com)
+* [Site Blindado](https://www.siteblindado.com/)
+* [Skosh Interative](http://skosh.io)
+* [Sqrrl Fintech](https://sqrrl.in)
+* Tag 225
+* tempfil.es
+* [VNET a.s.](https://vnet.sk/sk/)
+* Wargaming
+* [Waterfall](www.waterfall.com)
+* [Webinterpret](https://webinterpret.com)
+* [Zetaops](http://www.zetaops.io)
+* [Zoetrope Labs](https://zoetrope.io)
+* [Zoomi](http://zoomiinc.com)
