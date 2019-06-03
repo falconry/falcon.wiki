@@ -41,6 +41,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Lyxel Labs](http://lyxellabs.com/)
 * [MLB Advanced Media](https://www.mlb.com/)
 * Mesosphere
+* [Openbank](https://www.openbank.es/en/)
 * [OpenStack](https://www.openstack.org/)
 * Opera Software
 * [Orchestrator](https://www.getorchestrator.com)
