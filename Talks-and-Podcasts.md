@@ -2,6 +2,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Blog Posts
 
+* [Falcon API Framework on Docker](https://mertblog.net/falcon-api-framework-on-docker/) (2019)
 * [Building Very Fast App Backends with Falcon Web Framework on PyPy](https://www.alibabacloud.com/blog/building-very-fast-app-backends-with-falcon-web-framework-on-pypy_594282) (2018)
 * [Asynchronous Tasks with Falcon and Celery](https://testdriven.io/asynchronous-tasks-with-falcon-and-celery) (2018)
 * [Create a scalable REST API with Falcon and RHSCL](https://developers.redhat.com/blog/2017/12/29/create-scalable-rest-api-falcon-rhscl/) (2017)
