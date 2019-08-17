@@ -35,6 +35,9 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [jsonschema](https://python-jsonschema.readthedocs.io)
   * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
   * [alchemize](https://alchemize.readthedocs.io/)
+  * [marshmallow](https://marshmallow.readthedocs.io/en/latest/)
+* Request validation
+  * [webargs](https://webargs.readthedocs.io/en/latest/)
 * Databases
   * [SQLAlchemy](http://www.sqlalchemy.org/)
   * [SQLAlchemy-Utils](https://sqlalchemy-utils.readthedocs.io/)
