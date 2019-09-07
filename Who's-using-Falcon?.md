@@ -29,6 +29,7 @@ _Please add your framework, project, or company below. Thanks!_
 * EMC
 * [Gengo](https://www.gengo.com)
 * [GOVCERT.LU](https://www.govcert.lu)
+* Haven Health Solutions (https://havenhealthsolutions.com)
 * [HDE](https://hde.co.jp/en/)
 * Hurricane Electric
 * [JD.COM](https://www.jd.com/)
@@ -60,7 +61,6 @@ _Please add your framework, project, or company below. Thanks!_
 * [Site Blindado](https://www.siteblindado.com/)
 * [Skosh Interative](http://skosh.io)
 * [Sqrrl Fintech](https://sqrrl.in)
-* Tag 225
 * tempfil.es
 * [VNET a.s.](https://vnet.sk/sk/)
 * Wargaming
