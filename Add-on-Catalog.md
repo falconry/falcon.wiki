@@ -34,5 +34,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-sslify](https://pypi.python.org/pypi/falcon-sslify) Middleware to redirect HTTP to HTTPS
   * [falcon_ask](https://github.com/pvsune/falcon_ask) Toolkit for writing Amazon Alexa skills in your Falcon app
   * [falcon_sugar](https://github.com/Bogdanp/falcon_sugar)  Small bits of syntactic sugar for Falcon apps
-  * [falcon-prometheus](https://gitlab.com/shdh/falcon-prometheus) Middleware to create a Prometheus /metrics endpoint
+  * [falcon-prometheus](https://gitlab.com/shdh/falcon-prometheus) Middleware to create a Prometheus /metrics
+  * [falcon-autocrud] (https://pypi.org/project/falcon-autocrud/) 
+endpoint
    * [falcon-jinja](https://github.com/mikeylight/falcon-jinja) Jinja2 support for Falcon.
