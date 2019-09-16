@@ -19,6 +19,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
   * [falconjsonio](https://pypi.python.org/pypi/falconjsonio/1.0.1) JSON-Schema input and output for Falcon
   * [falcon_json](https://pypi.python.org/pypi/falcon_json) Falcon JSON helpers
+  * [falcon-marshmallow](https://github.com/mplanchard/falcon-marshmallow) Automatically validate and (de)serialize incoming and outgoing JSON with Marshmallow schemas
   * [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
   * [stoplight](https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
   * [falguard](https://github.com/gwaramadze/falguard) Requests validation against OpenAPI (Swagger) schema
