@@ -27,6 +27,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-apispec](https://github.com/alysivji/falcon-apispec) [APISpec](https://github.com/marshmallow-code/apispec) plugin that generates OpenAPI specification (aka Swagger) for Falcon web applications
   * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
   * [falcon-openapi](https://github.com/StoicPerlman/falcon-openapi) An OpenAPI first approach to Falcon APIs
+  * [falibrary](https://github.com/kemingy/falibrary) OpenAPI spec generation and validation with Python annotations.
 * Other
   * [falcon-resource-factory](https://pypi.python.org/pypi/falcon-resource-factory) Handle requests for a single item as well as multiple items
   * [pytest-falcon-client](https://github.com/sivakov512/pytest-falcon-client) Pytest fixture with awesome client
