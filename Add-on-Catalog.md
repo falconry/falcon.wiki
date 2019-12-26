@@ -11,6 +11,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
 
 * Caching
   * [falcon-redis-cache](https://github.com/neetjn/falcon-redis-cache) Redis cache middleware
+  * [falcon-caching](https://github.com/zoltan-fedor/falcon-caching) Caching middleware (Redis, Memcached, etc)
 
 * Security
   * [Secure](https://github.com/cakinney/secure) 🔒 security headers and cookie attributes for Python web frameworks
