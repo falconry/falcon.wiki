@@ -31,6 +31,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
 * Serialization
   * [ujson](https://pypi.python.org/pypi/ujson)
     * Warning: Only use with CPython (ujson is actually slower than json on PyPy)
+  * [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson)
   * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
   * [jsonschema](https://python-jsonschema.readthedocs.io)
   * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
@@ -42,6 +43,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [SQLAlchemy](http://www.sqlalchemy.org/)
   * [SQLAlchemy-Utils](https://sqlalchemy-utils.readthedocs.io/)
   * [psycopg2cffi](https://pypi.python.org/pypi/psycopg2cffi)
+  * [Pony ORM](https://ponyorm.org)
 * Files
   * [aiofiles](https://github.com/Tinche/aiofiles)
     * For use with Falcon's upcoming asyncio support
