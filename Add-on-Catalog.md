@@ -41,3 +41,4 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-autocrud](https://pypi.org/project/falcon-autocrud/) Makes RESTful CRUD easier. 
   * [falcon-jinja](https://github.com/mikeylight/falcon-jinja) Jinja2 support for Falcon.
   * [falcon-sqla](https://github.com/vytas7/falcon-sqla) Middleware to integrate Falcon with SQLAlchemy
+  * [Camembert](https://github.com/Jithinqw/Camembert/tree/master/camembert)Utils middleware for Falcon.
