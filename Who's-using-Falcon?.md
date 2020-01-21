@@ -61,6 +61,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [SiQueries](http://siqueries.com)
 * [Site Blindado](https://www.siteblindado.com/)
 * [Skosh Interative](http://skosh.io)
+* [snapADDY](https://www.snapaddy.com/)
 * [Sqrrl Fintech](https://sqrrl.in)
 * tempfil.es
 * [VNET a.s.](https://vnet.sk/sk/)
