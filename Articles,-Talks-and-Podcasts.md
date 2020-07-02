@@ -11,6 +11,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 * [Asynchronous Tasks with Falcon and Celery](https://testdriven.io/asynchronous-tasks-with-falcon-and-celery) (2018)
 * [Building a fast inference service with Falcon and Bjoern](https://alexpnt.github.io/2018/01/06/fast-inference-falcon-bjoern) (2018)
 * [Create a scalable REST API with Falcon and RHSCL](https://developers.redhat.com/blog/2017/12/29/create-scalable-rest-api-falcon-rhscl/) (2017)
+* [https://opensourceforu.com/2016/11/falcon-high-performance-lightweight-web-framework/](https://opensourceforu.com/2016/11/falcon-high-performance-lightweight-web-framework/) (2016)
 * [An Unladen Web Framework](http://blog.kgriffs.com/2013/07/02/python-fast-web-service-framework.html) (2013)
 
 ## Podcasts
