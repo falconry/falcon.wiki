@@ -2,6 +2,8 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Blog Posts
 
+* [Async Python is Not Faster](http://calpaterson.com/async-python-is-not-faster.html) (2020)
+  * (But note that Falcon 3.0 supports ASGI HTTP and WebSocket protocols if your use case makes sense for async.)
 * [Falcon API Framework on Docker](https://mertblog.net/falcon-api-framework-on-docker/) (2019)
 * [Building Very Fast App Backends with Falcon Web Framework on PyPy](https://www.alibabacloud.com/blog/building-very-fast-app-backends-with-falcon-web-framework-on-pypy_594282) (2018)
 * [Asynchronous Tasks with Falcon and Celery](https://testdriven.io/asynchronous-tasks-with-falcon-and-celery) (2018)
