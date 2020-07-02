@@ -7,6 +7,5 @@ The [documentation for the Falcon framework](http://falcon.readthedocs.org/en/la
 * [[Complementary Packages]] 
 * [[Project Templates and Samples]]
 * [[Articles, Talks and Podcasts]]
-* [[Articles]]
 
 
