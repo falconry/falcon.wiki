@@ -1,6 +1,6 @@
 _Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
-## Blog Posts
+## Articles
 
 * [Async Python is Not Faster](http://calpaterson.com/async-python-is-not-faster.html) (2020)
   * (But note that Falcon 3.0 supports ASGI HTTP and WebSocket protocols if your use case makes sense for async.)
