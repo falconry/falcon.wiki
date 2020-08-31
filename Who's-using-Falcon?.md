@@ -17,6 +17,7 @@ _Please add your framework, project, or company below. Thanks!_
 
 ## Organizations
 
+* [Hyperdimensions](https://www.hyper-dimensions.com)
 * [7ideas](http://www.7ideas.com)
 * [Appido Streaming Service](https://www.appido.ir)
 * [Asiana Tech](https://www.asianatech.com/)
