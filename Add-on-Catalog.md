@@ -15,6 +15,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
 
 * Security
   * [Secure](https://github.com/cakinney/secure) 🔒 security headers and cookie attributes for Python web frameworks
+  * [falcon-limiter](https://github.com/zoltan-fedor/falcon-limiter) Rate limiting middleware supporting advanced rate limit strategies
 
 * Serialization and Validation
   * [falcon-jsonify](https://github.com/AndreiRegiani/falcon-jsonify) Middleware component to serialize/deserialize JSON with built-in input validation
