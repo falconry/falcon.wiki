@@ -21,6 +21,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [7ideas](http://www.7ideas.com)
 * [Appido Streaming Service](https://www.appido.ir)
 * [Asiana Tech](https://www.asianatech.com/)
+* [Bitlo](https://www.bitlo.com)
 * [Buzzni](https://www.hsmoa.com)
 * [Clevy](https://www.clevy.io)
 * Cronitor
