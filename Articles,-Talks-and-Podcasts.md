@@ -2,6 +2,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Articles
 
+* [An Introduction to the Falcon Framework](https://medium.com/better-programming/an-introduction-to-the-falcon-framework-a787ceea098) (2020)
 * [Async Python is Not Faster](http://calpaterson.com/async-python-is-not-faster.html) (2020)
   * Editor's Note: Although the premise of this article is controversial, it does provide an insight into Falcon's sync performance. Falcon 3.0 supports ASGI (HTTP and WebSocket protocols) if your use case makes sense for async.
 * [Python Web Frameworks: Django vs Flask vs Falcon](https://codepoets.it/blog/python-web-frameworks-django-vs-flask-vs-falcon) (2019)
