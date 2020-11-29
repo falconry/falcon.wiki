@@ -17,7 +17,6 @@ _Please add your framework, project, or company below. Thanks!_
 
 ## Organizations
 
-* [Hyperdimensions](https://www.hyper-dimensions.com)
 * [7ideas](http://www.7ideas.com)
 * [Appido Streaming Service](https://www.appido.ir)
 * [Asiana Tech](https://www.asianatech.com/)
@@ -34,6 +33,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Haven Health Solutions](https://havenhealthsolutions.com)
 * [HDE](https://hde.co.jp/en/)
 * Hurricane Electric
+* [Hyperdimensions](https://www.hyper-dimensions.com)
 * [JD.COM](https://www.jd.com/)
 * [JW Player](https://www.jwplayer.com/)
 * [KelasKita](https://kelaskita.com)
