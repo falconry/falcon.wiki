@@ -2,6 +2,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Articles
 
+* [Python Falcon Microservice With MongoDB and Docker](https://dzone.com/articles/python-falcon-microservice-with-mongodb-and-docker) (2020)
 * [An Introduction to the Falcon Framework](https://medium.com/better-programming/an-introduction-to-the-falcon-framework-a787ceea098) (2020)
 * [Ignore All Web Performance Benchmarks, Including This One](https://blog.miguelgrinberg.com/post/ignore-all-web-performance-benchmarks-including-this-one) (2020)
   * Editor's Note: This article challenges some of the conclusions drawn in the controversial "Async Python is Not Faster" below, as well as points out the inherent subjectivity of benchmarking. Nevertheless, we find it noteworthy that Falcon + Gevent + Meinheld is observed to be the fastest combination.
