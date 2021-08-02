@@ -12,6 +12,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 * [Creating a REST API with MongoDB and the Falcon Framework Python](https://dev.to/m4cs/creating-a-rest-api-with-mongodb-and-the-falcon-framework-python-5i6) (2019)
 * [Falcon API Framework on Docker](https://mertblog.net/falcon-api-framework-on-docker/) (2019)
 * [Build a Python REST API Server for Quick Mocking](https://stoplight.io/blog/python-rest-api/) (2019)
+* [Falcon: creating simple and fast API](https://medium.com/the-computer-engineer-weekly-code-challenge/falcon-creating-simple-and-fast-api-93d4c4ab5a68) (2019)
 * [Building Very Fast App Backends with Falcon Web Framework on PyPy](https://www.alibabacloud.com/blog/building-very-fast-app-backends-with-falcon-web-framework-on-pypy_594282) (2018)
 * [Asynchronous Tasks with Falcon and Celery](https://testdriven.io/asynchronous-tasks-with-falcon-and-celery) (2018)
 * [Falcon REST API Fun: template field converters](https://medium.com/biodati/falcon-rest-api-fun-template-field-converters-dc968ad15ad3) (2018)
