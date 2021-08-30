@@ -1,7 +1,7 @@
 _Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
 ## Articles
-
+* [Build APIs with Falcon in Python — All essentials you need](https://medium.com/codex/build-apis-with-falcon-in-python-all-essentials-you-need-9e2c2a5e1759) (2021) (Partially paywalled)
 * [Python Falcon Microservice With MongoDB and Docker](https://dzone.com/articles/python-falcon-microservice-with-mongodb-and-docker) (2020)
 * [An Introduction to the Falcon Framework](https://medium.com/better-programming/an-introduction-to-the-falcon-framework-a787ceea098) (2020)
 * [Ignore All Web Performance Benchmarks, Including This One](https://blog.miguelgrinberg.com/post/ignore-all-web-performance-benchmarks-including-this-one) (2020)
