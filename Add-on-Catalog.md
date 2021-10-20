@@ -44,3 +44,4 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-jinja](https://github.com/mikeylight/falcon-jinja) Jinja2 support for Falcon.
   * [falcon-sqla](https://github.com/vytas7/falcon-sqla) Middleware to integrate Falcon with SQLAlchemy
   * [Camembert](https://github.com/Jithinqw/Camembert/tree/master/camembert) Utils middleware for Falcon.
+  * [elastic-apm-falcon](https://github.com/snapADDY/elastic-apm-falcon) Middleware for tracking Falcon requests/responses with Elastic APM.
