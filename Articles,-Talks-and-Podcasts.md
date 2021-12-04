@@ -1,7 +1,8 @@
 _Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
 ## Articles
-* [I](https://phrase.com/blog/posts/falcon-python-i18n/) (2021)
+* [An I18n Walkthrough for Falcon Web Apps in Python
+Falcon i18n](https://phrase.com/blog/posts/falcon-python-i18n/) (2021)
 * [The Falcon Web Framework — Should You Use It?](https://medium.com/affinityanswers-tech/the-falcon-web-framework-should-you-use-it-df3eaae78679) (2021)
 * [The simplest way to Build REST API with Falcon and Python 3.10: Application in Spatial Geometry](https://towardsdatascience.com/the-simplest-way-to-build-a-rest-api-with-falcon-and-python-3-10-application-in-spatial-geometry-c1ee305aed75) (2021)
 * [Build APIs with Falcon in Python — All essentials you need](https://medium.com/codex/build-apis-with-falcon-in-python-all-essentials-you-need-9e2c2a5e1759) (2021) (Partially paywalled)
