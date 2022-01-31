@@ -46,7 +46,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [Pony ORM](https://ponyorm.org)
 * Files
   * [aiofiles](https://github.com/Tinche/aiofiles)
-    * For use with Falcon's upcoming asyncio support
+    * For use with Falcon's ASGI apps
 * Rate Limiting
   * [backoff](https://pypi.python.org/pypi/backoff)
   * [limits](https://pypi.python.org/pypi/limits/1.2.0)
