@@ -5,7 +5,6 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
 * AuthN/Z
   * [falcon-oauth](https://github.com/yohanboniface/falcon-oauth) Oauth support
   * [falcon-cors](https://github.com/lwcolton/falcon-cors/) CORS management
-  * [falcon-jwt-checker](https://github.com/jhildreth/falcon-jwt-checker) JSON Web Token Checking
   * [falcon-auth](https://pypi.python.org/pypi/falcon-auth) Authentication Middleware + JWT/Basic/Token/Multi authentication Backends.
   * [falcon-policy](https://github.com/falconry/falcon-policy) Role-based security policy middleware
   * [falcon-auth2](https://pypi.python.org/pypi/falcon-auth2) Authentication Middleware with Multiple authentication backends and async support.
