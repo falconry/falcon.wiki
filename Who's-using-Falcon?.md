@@ -14,6 +14,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [IUS](https://ius.io)
 * [Mailman](http://www.list.org/)
 * [Sikr](https://github.com/sikrvault/sikr)
+* [nostr-relay](https://github.com/davestgermain/nostr_relay)
 
 ## Organizations
 
