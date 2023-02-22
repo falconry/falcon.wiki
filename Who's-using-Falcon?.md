@@ -55,11 +55,11 @@ _Please add your framework, project, or company below. Thanks!_
 * [Perdix Software](https://www.perdixsw.com)
 * [Perdoo](https://www.perdoo.com)
 * [Plexxi](plexxi.com)
+* [Quickchannel](https://www.quickchannel.com/)
 * Rackspace
 * [Roomdi.com](http://www.roomdi.com)
 * Royal Bank of Scotland
 * [SWIPS](http://swips.co)
-* [Screen9](https://screen9.com)
 * [SEEK Ltd](https://www.seek.com.au/about)
 * [SSENSE](https://www.ssense.com)
 * Shiftgig
