@@ -15,6 +15,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Mailman](http://www.list.org/)
 * [Sikr](https://github.com/sikrvault/sikr)
 * [nostr-relay](https://github.com/davestgermain/nostr_relay)
+* [Snippets](https://snippets.documatt.com), online reStructuredText editor and preview
 
 ## Organizations
 
