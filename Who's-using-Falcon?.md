@@ -7,8 +7,6 @@ _Please add your framework, project, or company below. Thanks!_
 
 ## Community Projects
 
-* [BAN](https://github.com/etalab/ban)
-* [Exchangerates API](https://exchangeratesapi.io/)
 * [Iris](https://github.com/linkedin/iris)
 * [Iris relay](https://github.com/linkedin/iris-relay)
 * [IUS](https://ius.io)
