@@ -29,14 +29,20 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [streaming-form-data](https://github.com/siddhantgoel/streaming-form-data)
     * Use to parse ``multipart/form-data`` in chunks
 * Serialization
+  * [alchemize](https://alchemize.readthedocs.io/)
+  * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
+  * [ijson](https://github.com/ICRAR/ijson)
+    * Iterative JSON parser
+  * [jsonschema](https://python-jsonschema.readthedocs.io)
+  * [marshmallow](https://marshmallow.readthedocs.io/en/latest/)
+  * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
+  * [msgspec](https://jcristharif.com/msgspec/)
+    * One of the fastest data serialization and validation libraries; supports JSON, Msgpack and YAML
+  * [orjson](https://github.com/ijl/orjson)
+    * A fast JSON library wrapping Rust's Serde
+  * [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson)
   * [ujson](https://pypi.python.org/pypi/ujson)
     * Warning: Only use with CPython (ujson is actually slower than json on PyPy)
-  * [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson)
-  * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
-  * [jsonschema](https://python-jsonschema.readthedocs.io)
-  * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
-  * [alchemize](https://alchemize.readthedocs.io/)
-  * [marshmallow](https://marshmallow.readthedocs.io/en/latest/)
 * Request validation
   * [webargs](https://webargs.readthedocs.io/en/latest/)
 * Databases
