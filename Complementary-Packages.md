@@ -27,7 +27,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [aumbry](https://aumbry.readthedocs.io/)
 * Forms
   * [streaming-form-data](https://github.com/siddhantgoel/streaming-form-data)
-    * Use to parse ``multipart/form-data`` in chunks
+    * Use to parse ``multipart/form-data`` in chunks (Editor's Note: As of 3.0+, Falcon supports efficient parsing of [multipart forms](https://falcon.readthedocs.io/en/stable/api/multipart.html) out of the box.)
 * Serialization
   * [alchemize](https://alchemize.readthedocs.io/)
   * [fastjsonschema](http://opensource.seznam.cz/python-fastjsonschema/)
