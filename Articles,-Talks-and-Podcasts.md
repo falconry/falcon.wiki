@@ -1,6 +1,7 @@
 _Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
 ## Articles
+* [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2024)
 * [Creating URL-encoded URLs in Falcon web framework](https://documatt.com/blog/2023/falcon-url-encode-2F.html#creating-url-encoded-urls-in-falcon-web-framework) (2023)
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2022)
 * [An I18n Walkthrough for Falcon Web Apps in Python](https://phrase.com/blog/posts/falcon-python-i18n/) (2021)
