@@ -69,7 +69,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Skosh Interative](http://skosh.io)
 * [snapADDY](https://www.snapaddy.com/)
 * [Sqrrl Fintech](https://sqrrl.in)
-* [SOOMGO](https://soomgo.com/)
+* [Soomgo](https://soomgo.com/)
 * [tempfil.es](https://tempfil.es)
 * [VNET a.s.](https://vnet.sk/sk/)
 * Wargaming
