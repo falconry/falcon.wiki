@@ -27,6 +27,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Clevy](https://www.clevy.io)
 * Cronitor
 * [Dalia](https://daliaresearch.com)
+* [Documatt](https://documatt.com), writing books and docs in Markdown or reStructuredText with preview and hosting
 * [Docsie](https://docsie.io)
 * [eControls](https://dg2r.fr)
 * EMC
