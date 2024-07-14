@@ -2,7 +2,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Articles
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2024)
-* [Creating URL-encoded URLs in Falcon web framework](https://documatt.com/blog/2023/falcon-url-encode-2F.html#creating-url-encoded-urls-in-falcon-web-framework) (2023)
+* [Creating URL-encoded URLs in Falcon web framework](https://documatt.com/blog/23/falcon-url-encode-2F/) (2023)
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2022)
 * [An I18n Walkthrough for Falcon Web Apps in Python](https://phrase.com/blog/posts/falcon-python-i18n/) (2021)
 * [The Falcon Web Framework — Should You Use It?](https://medium.com/affinityanswers-tech/the-falcon-web-framework-should-you-use-it-df3eaae78679) (2021)
@@ -14,7 +14,6 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
   * Editor's Note: This article challenges some of the conclusions drawn in the controversial "Async Python is Not Faster" below, as well as points out the inherent subjectivity of benchmarking. Nevertheless, we find it noteworthy that Falcon + Gevent + Meinheld is observed to be the fastest combination.
 * [Async Python is Not Faster](http://calpaterson.com/async-python-is-not-faster.html) (2020)
   * Editor's Note: Although the premise of this article is controversial, it does provide an insight into Falcon's sync performance. Falcon 3.0 supports ASGI (HTTP and WebSocket protocols) if your use case makes sense for async.
-* [Implementing simple API using Python Falcon](https://eddrichjanzzen.github.io/blog/2020/06/26/Simple-CRUD-python-falcon.html) (2020)
 * [Python Web Frameworks: Django vs Flask vs Falcon](https://codepoets.it/blog/python-web-frameworks-django-vs-flask-vs-falcon) (2019)
 * [Creating a REST API with MongoDB and the Falcon Framework Python](https://dev.to/m4cs/creating-a-rest-api-with-mongodb-and-the-falcon-framework-python-5i6) (2019)
 * [Falcon API Framework on Docker](https://mertblog.net/falcon-api-framework-on-docker/) (2019)
