@@ -4,3 +4,5 @@ This is a collection of large language models (LLM) as well as other types of AI
 * [Ollama](https://ollama.com/) – a fantastic project to run many free LLMs on your machine or server; it even has Python client for its HTTP API ([ollama](https://pypi.org/project/ollama/) on PyPI).
 
 # Optimized for Falcon
+* [Falcon Agent](https://app.commanddash.io/agent/github_falconry_falcon) on [CommandDash.io](https://commanddash.io/).
+* [Falcon Guru](https://gurubase.io/g/falcon-framework) on [Gurubase.io](https://gurubase.io/).
