@@ -8,4 +8,5 @@ The [documentation for the Falcon framework](http://falcon.readthedocs.org/en/la
 * [[Project Templates and Samples]]
 * [[Articles, Talks and Podcasts]]
 * [[Higher Level Frameworks]]
+* [[AI Assistants]]
 
