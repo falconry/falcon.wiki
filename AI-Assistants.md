@@ -5,4 +5,4 @@ This is a collection of large language models (LLM) as well as other types of AI
 
 # Optimized for Falcon
 * [Falcon Agent](https://app.commanddash.io/agent/github_falconry_falcon) on [CommandDash.io](https://commanddash.io/).
-* [Falcon Guru](https://gurubase.io/g/falcon-framework) on [Gurubase.io](https://gurubase.io/).
+* You can [Ask Falcon Guru](https://gurubase.io/g/falcon-framework) on [Gurubase.io](https://gurubase.io/). It is a Falcon-focused AI that answers your questions.
