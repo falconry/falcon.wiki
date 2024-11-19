@@ -35,4 +35,5 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 
 ## Talks
 
+* [EuroPython 2024 — Sprint orientation](https://www.youtube.com/watch?v=8Vv4l2Q0tHk&t=222s) ([@vytas7](https://github.com/vytas7) and [@CaselIT](https://github.com/CaselIT) present Falcon) (2024)
 * [The Definitive Introduction to Falcon](https://speakerdeck.com/cabrera/the-definitive-introduction-to-falcon) (2013)
