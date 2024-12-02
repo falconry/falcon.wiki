@@ -60,3 +60,5 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [specter](https://specter.readthedocs.io)
   * [pretend](https://pypi.python.org/pypi/pretend)
   * [testing.postgresql](https://pypi.python.org/pypi/testing.postgresql/)
+  * [pifpaf](https://github.com/jd/pifpaf)
+    * Similar to `testing.postgresql`, but supports many popular databases
