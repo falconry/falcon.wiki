@@ -64,3 +64,5 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
 :point_right: In addition to the above Python packages, you may want to check out OAuth, rate-limiting, and other features offered by popular open-source API gateways:
 * [Apache APISIX](https://api7.ai/apisix)
 * [Kong API Gateway](https://docs.konghq.com/)
+* [KrakenD Community Edition](https://github.com/krakend/krakend-ce)
+* [Tyk API Gateway](https://github.com/TykTechnologies/tyk)
