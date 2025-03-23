@@ -6,7 +6,7 @@ _Please link to your Falcon-related blog posts, talks, and podcast episodes belo
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2022)
 * [An I18n Walkthrough for Falcon Web Apps in Python](https://phrase.com/blog/posts/falcon-python-i18n/) (2021)
 * [The Falcon Web Framework — Should You Use It?](https://medium.com/affinityanswers-tech/the-falcon-web-framework-should-you-use-it-df3eaae78679) (2021)
-* [The simplest way to Build REST API with Falcon and Python 3.10: Application in Spatial Geometry](https://towardsdatascience.com/the-simplest-way-to-build-a-rest-api-with-falcon-and-python-3-10-application-in-spatial-geometry-c1ee305aed75) (2021)
+* [The simplest way to Build REST API with Falcon and Python 3.10: Application in Spatial Geometry](https://medium.com/data-science/the-simplest-way-to-build-a-rest-api-with-falcon-and-python-3-10-application-in-spatial-geometry-c1ee305aed75) (2021)
 * [Build APIs with Falcon in Python — All essentials you need](https://medium.com/codex/build-apis-with-falcon-in-python-all-essentials-you-need-9e2c2a5e1759) (2021) (Partially paywalled)
 * [Python Falcon Microservice With MongoDB and Docker](https://dzone.com/articles/python-falcon-microservice-with-mongodb-and-docker) (2020)
 * [An Introduction to the Falcon Framework](https://medium.com/better-programming/an-introduction-to-the-falcon-framework-a787ceea098) (2020)
