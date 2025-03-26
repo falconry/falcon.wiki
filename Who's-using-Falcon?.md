@@ -59,6 +59,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Soomgo](https://soomgo.com/)
 * [Subreply](https://subreply.com/)
 * [tempfil.es](https://tempfil.es)
+* [TensorChord](https://github.com/tensorchord)
 * [VNET a.s.](https://vnet.sk/sk/)
 * Wargaming
 * [Webinterpret](https://webinterpret.com)
