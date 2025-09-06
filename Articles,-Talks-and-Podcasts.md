@@ -1,6 +1,7 @@
 _Please link to your Falcon-related blog posts, talks, and podcast episodes below. Thanks!_
 
 ## Articles
+* [Falcon: The Lightweight Python Framework for High-Performance APIs](https://medium.com/@anjalikakde48/falcon-the-lightweight-python-framework-for-high-performance-apis-991410416c18) (2025)
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2024)
 * [Creating URL-encoded URLs in Falcon web framework](https://documatt.com/blog/23/falcon-url-encode-2F/) (2023)
 * [Monitoring apps based on Falcon Web Framework with OpenTelemetry](https://signoz.io/blog/opentelemetry-falcon/) (2022)
