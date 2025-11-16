@@ -10,7 +10,11 @@ _Please add your framework, project, or company below. Thanks!_
 * [Iris](https://github.com/linkedin/iris)
 * [Iris relay](https://github.com/linkedin/iris-relay)
 * [IUS](https://ius.io)
+* [keripy](https://github.com/WebOfTrust/keripy)
 * [Mailman](http://www.list.org/)
+* [Nominatim](https://nominatim.org/)
+* [Poseidon](https://github.com/faucetsdn/poseidon)
+* [Robotoff](https://openfoodfacts.github.io/robotoff/)
 * [Sikr](https://github.com/sikrvault/sikr)
 * [nostr-relay](https://github.com/davestgermain/nostr_relay)
 * [Snippets](https://snippets.documatt.com), online reStructuredText editor and preview
