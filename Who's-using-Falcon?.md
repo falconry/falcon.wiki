@@ -7,16 +7,20 @@ _Please add your framework, project, or company below. Thanks!_
 
 ## Community Projects
 
+* [Addok](https://github.com/addok/addok)
+* [EPyT-Flow](https://github.com/WaterFutures/EPyT-Flow)
+* [fastDeploy](https://github.com/notAI-tech/fastDeploy)
 * [Iris](https://github.com/linkedin/iris)
 * [Iris relay](https://github.com/linkedin/iris-relay)
 * [IUS](https://ius.io)
 * [keripy](https://github.com/WebOfTrust/keripy)
 * [Mailman](http://www.list.org/)
+* [Morph-KGC](https://github.com/morph-kgc/morph-kgc)
 * [Nominatim](https://nominatim.org/)
+* [nostr-relay](https://github.com/davestgermain/nostr_relay)
 * [Poseidon](https://github.com/faucetsdn/poseidon)
 * [Robotoff](https://openfoodfacts.github.io/robotoff/)
 * [Sikr](https://github.com/sikrvault/sikr)
-* [nostr-relay](https://github.com/davestgermain/nostr_relay)
 * [Snippets](https://snippets.documatt.com), online reStructuredText editor and preview
 
 ## Organizations
