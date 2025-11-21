@@ -28,7 +28,8 @@ _Please add your framework, project, or company below. Thanks!_
 * [7ideas](http://www.7ideas.com)
 * [Asiana Tech](https://www.asianatech.com/)
 * [Atomised Co-operative Ltd](https://www.atomised.coop/)
-* [Bitlo](https://www.bitlo.com?utm_source=hakki_konu)
+* [Bitlo](https://www.bitlo.com)
+* [Bookla Foundation](https://github.com/bookla-foundation)
 * Cronitor
 * [Documatt](https://documatt.com), writing books and docs in Markdown or reStructuredText with preview and hosting
 * [Docsie](https://docsie.io)
@@ -46,6 +47,7 @@ _Please add your framework, project, or company below. Thanks!_
 * Leadpages
 * Linkedin
 * [Loanzen Technology](https://loanzen.in)
+* [Lyxel&Flamingo](https://lyxelandflamingo.com/)
 * [MLB Advanced Media](https://www.mlb.com/)
 * Mesosphere
 * [Oikolab](https://oikolab.com/)
