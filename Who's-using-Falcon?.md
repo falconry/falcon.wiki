@@ -18,6 +18,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Morph-KGC](https://github.com/morph-kgc/morph-kgc)
 * [Nominatim](https://nominatim.org/)
 * [nostr-relay](https://github.com/davestgermain/nostr_relay)
+* [Oríon](https://github.com/Epistimio/orion)
 * [Poseidon](https://github.com/faucetsdn/poseidon)
 * [Robotoff](https://openfoodfacts.github.io/robotoff/)
 * [Sikr](https://github.com/sikrvault/sikr)
