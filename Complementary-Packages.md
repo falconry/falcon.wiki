@@ -34,7 +34,7 @@ This page provides examples of general-purpose (i.e., not Falcon-specific) Pytho
   * [marshmallow](https://marshmallow.readthedocs.io/en/latest/)
   * [msgpack](https://pypi.python.org/pypi/msgpack-python/)
   * [msgspec](https://jcristharif.com/msgspec/)
-    * One of the fastest data serialization and validation libraries; supports JSON, Msgpack and YAML
+    * One of the fastest data serialization and validation libraries; supports JSON, Msgpack and YAML; see also: [Msgspec Integration](https://falcon.readthedocs.io/en/stable/user/recipes/msgspec-integration.html)
   * [orjson](https://github.com/ijl/orjson)
     * A fast JSON library wrapping Rust's Serde
   * [python-rapidjson](https://github.com/python-rapidjson/python-rapidjson)
