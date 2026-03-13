@@ -25,6 +25,7 @@ This list is only meant as a starting point; you may wish to [search PyPI direct
   * [falcon-multipart](https://github.com/yohanboniface/falcon-multipart) Parse multipart/form-data in Falcon
   * [stoplight](https://github.com/painterjd/stoplight) Input validation with support for Falcon and other frameworks
   * [falguard](https://github.com/gwaramadze/falguard) Requests validation against OpenAPI (Swagger) schema
+  * [falcon-swoop](https://github.com/osanj/falcon-swoop) Quickly build APIs with pydantic models, with automated OpenAPI spec generation
 * API Specification
   * [falcon-apispec](https://github.com/alysivji/falcon-apispec) [APISpec](https://github.com/marshmallow-code/apispec) plugin that generates OpenAPI specification (aka Swagger) for Falcon web applications
   * [py2swagger](https://github.com/Arello-Mobile/py2swagger) OpenAPI specification generator
