@@ -41,7 +41,7 @@ _Please add your framework, project, or company below. Thanks!_
 * [Haven Health Solutions](https://havenhealthsolutions.com)
 * [HDE](https://hde.co.jp/en/)
 * Hurricane Electric
-* [Hetman](https://hetman.app)
+* [Krywok](https://krywok.com)
 * [IBM Cloud](https://www.ibm.com/cloud)
 * [JD.COM](https://www.jd.com/)
 * [JW Player](https://www.jwplayer.com/)
